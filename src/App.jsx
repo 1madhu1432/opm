@@ -7,6 +7,9 @@ import OPPayments from './pages/OPPayments'
 import IPRegistration from './pages/IPRegistration'
 import LabServices from './pages/LabServices'
 import Reports from './pages/Reports'
+import DoctorWorkStation from './pages/DoctorWorkStation'
+import IPBilling from './pages/IPBilling'
+import MasterData from './pages/MasterData'
 import Layout from './components/Layout'
 import './index.css'
 
@@ -41,8 +44,11 @@ export default function App() {
             <Route path="registration" element={<Registration />} />
             <Route path="op-payments" element={<OPPayments />} />
             <Route path="ip-registration" element={<IPRegistration />} />
+            <Route path="ip-billing" element={<IPBilling />} />
+            <Route path="doctor-workstation" element={<DoctorWorkStation />} />
             <Route path="lab-services" element={<LabServices />} />
             <Route path="reports" element={<Reports />} />
+            <Route path="master-data" element={<MasterData />} />
           </Route>
         </Routes>
       </BrowserRouter>

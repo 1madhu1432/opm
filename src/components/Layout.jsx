@@ -29,13 +29,19 @@ export default function Layout() {
           </NavLink>
 
           <div className="nav-section-title">Out Patient</div>
+          <NavLink to="/doctor-workstation" className={({isActive}) => `nav-item ${isActive ? 'active' : ''}`}>
+            <span className="nav-icon">👨‍⚕️</span> Dr. Workstation
+          </NavLink>
           <NavLink to="/op-payments" className={({isActive}) => `nav-item ${isActive ? 'active' : ''}`}>
             <span className="nav-icon">💳</span> OP Payments
           </NavLink>
 
           <div className="nav-section-title">In Patient</div>
           <NavLink to="/ip-registration" className={({isActive}) => `nav-item ${isActive ? 'active' : ''}`}>
-            <span className="nav-icon">🏥</span> IP Registration
+            <span className="nav-icon">🏥</span> IP Admissions
+          </NavLink>
+          <NavLink to="/ip-billing" className={({isActive}) => `nav-item ${isActive ? 'active' : ''}`}>
+            <span className="nav-icon">🧾</span> IP Billing
           </NavLink>
 
           <div className="nav-section-title">Diagnostics</div>
@@ -43,9 +49,12 @@ export default function Layout() {
             <span className="nav-icon">🔬</span> Lab Services
           </NavLink>
 
-          <div className="nav-section-title">Analytics</div>
+          <div className="nav-section-title">Analytics & Setup</div>
           <NavLink to="/reports" className={({isActive}) => `nav-item ${isActive ? 'active' : ''}`}>
             <span className="nav-icon">📈</span> Reports
+          </NavLink>
+          <NavLink to="/master-data" className={({isActive}) => `nav-item ${isActive ? 'active' : ''}`}>
+            <span className="nav-icon">⚙️</span> Master Data
           </NavLink>
         </nav>
 
